@@ -10,7 +10,7 @@ Not 8 web engines — 8 completely different databases. Live web, 250M academic 
 openclaw skills install multi-domain-search
 ```
 
-Or browse on ClawHub: [clawhub.ai/plagtech/multi-domain-search](https://clawhub.ai/plagtech/multi-domain-search)
+Or browse on ClawHub: [clawhub.ai/plagtech/multi-search-skill](https://clawhub.ai/plagtech/multi-search-skill)
 
 ## Search Domains
 
